@@ -9,5 +9,25 @@ package modelo.diagnostico;
  * @author jhosepbv
  */
 public class Diagnostico {
-    
+
+    private int idDiagnostico;
+    private String fecha;
+    private String observaciones;
+
+    private Familia familia;
+    private AspectoSocioeconomico socioeconomico;
+    private AspectoGeograficoTerritorial geografico;
+    private AspectoEducativoFamiliar educativo;
+    private AspectoSocioculturalLinguistico sociocultural;
+    private RecursoTecnologico tecnologico;
+    private InteresEstudiante intereses;
+
+    public Diagnostico() {
+    }
+
+    // constructor completo
+
+    // getters y setters
+
+
 }

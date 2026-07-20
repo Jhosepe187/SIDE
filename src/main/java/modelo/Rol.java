@@ -8,6 +8,8 @@ package modelo;
  *
  * @author jhosepbv
  */
-public class Rol {
-    
+public enum Rol {
+    ADMINISTRADOR,
+    DOCENTE,
+    DIRECTOR
 }
